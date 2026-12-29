@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-29)
 
 - **Chart** is our app for charts of your data, in your browser at chart.scholarkit.app.
 - **Your data**: paste a table from Excel or Google Sheets, open a CSV or Excel file, or type it in. Chart picks a first chart for it, and marks the cells it can't read.
