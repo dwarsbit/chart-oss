@@ -16,8 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://chart.scholarkit.app">Open Chart</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="https://scholarkit.app/chart">Website</a> ·
+  <a href="https://scholarkit.app/docs/chart/getting-started/">Getting started</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/dwarsbit/polemic-oss">Polemic</a> ·
   <a href="https://github.com/dwarsbit/cursive-oss">Cursive</a>
 </p>
@@ -32,8 +33,7 @@ at the size of your journal's column.
 
 It runs in the browser, at
 [chart.scholarkit.app](https://chart.scholarkit.app), and is one of
-[the Scholarkit apps](#the-scholarkit-apps). Chart is still being tested: the
-website and the other apps don't show it yet.
+[the Scholarkit apps](#the-scholarkit-apps).
 
 ## Features
 
@@ -54,7 +54,7 @@ website and the other apps don't show it yet.
 
 ## The Scholarkit apps
 
-Chart comes next to nine other open-source apps for students and academics.
+Chart is one of eleven open-source apps for students and academics.
 
 | App                                         | What it's for                                                   | Source code                                              |
 | ------------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------- |
@@ -67,6 +67,8 @@ Chart comes next to nine other open-source apps for students and academics.
 | [Automata](https://scholarkit.app/automata) | Build and test automata, parse with grammars and draw L-systems | [automata-oss](https://github.com/dwarsbit/automata-oss) |
 | [Figure](https://scholarkit.app/figure)     | Draw diagrams for your paper, slides and notes                  | [figure-oss](https://github.com/dwarsbit/figure-oss)     |
 | [Logic](https://scholarkit.app/logic)       | Make truth tables and write proofs that are checked as you go   | [logic-oss](https://github.com/dwarsbit/logic-oss)       |
+| [Formula](https://scholarkit.app/formula)   | Solve equations, plot functions and check your own steps        | [formula-oss](https://github.com/dwarsbit/formula-oss)   |
+| [Chart](https://scholarkit.app/chart)       | Make charts from your data, with the numbers behind them        | [chart-oss](https://github.com/dwarsbit/chart-oss)       |
 
 ## Develop
 
