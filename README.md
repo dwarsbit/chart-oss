@@ -5,7 +5,7 @@
 <h1 align="center">Chart</h1>
 
 <p align="center">
-  <strong>Paste, compare, publish</strong><br>
+  <strong>Compare, spot, show</strong><br>
   Turn a table into a chart, with the numbers behind it.
 </p>
 
